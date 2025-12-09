@@ -1,0 +1,14 @@
+{
+  "keyPackagePatterns": [
+    "ameyo",
+    "acp",
+    "postgres",
+    "zabbix"
+  ],
+  "defaultRecentCapturesLimit": 10,
+  "pageSizeOptions": [25, 50, 100],
+  "theme": {
+    "mode": "light",
+    "accent": "#3b82f6"
+  }
+}

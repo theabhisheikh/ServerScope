@@ -1,0 +1,5 @@
+/root/serverscope/backend/agent/src/main/java/com/serverscope/agent/ServerScopeAgentApplication.java
+/root/serverscope/backend/agent/src/main/java/com/serverscope/agent/capture/CommandResult.java
+/root/serverscope/backend/agent/src/main/java/com/serverscope/agent/capture/CommandRunner.java
+/root/serverscope/backend/agent/src/main/java/com/serverscope/agent/capture/FullCaptureService.java
+/root/serverscope/backend/agent/src/main/java/com/serverscope/agent/cli/AgentCliRunner.java

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ServerScope</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="login-view" class="ss-login hidden">
+    <div class="ss-login-card">
+        <h1>ServerScope</h1>
+        <p class="tagline">Multi‑customer server inventory &amp; live health insights</p>
+        <div class="ss-login-form">
+            <label>
+                Username
+                <input type="text" id="login-username" autocomplete="username">
+            </label>
+            <label>
+                Password
+                <input type="password" id="login-password" autocomplete="current-password">
+            </label>
+            <button id="login-button" class="primary full-width">Sign in</button>
+            <p class="login-hint">
+                Hello Abhishek</code>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div id="app-root" class="hidden">
+    <header class="ss-header">
+        <div class="ss-header-main">
+            <div>
+                <h1>ServerScope</h1>
+                <p class="tagline">Server snapshots, package inventory, and dependency status.</p>
+            </div>
+            <div class="ss-user-info">
+                <span id="header-username"></span>
+                <button id="logout-button" class="ss-link-button">Logout</button>
+            </div>
+        </div>
+        <div class="ss-header-toolbar">
+            <div class="ss-select-group">
+                <label>
+                    Customer
+                    <select id="customer-select"></select>
+                </label>
+                <label>
+                    Server
+                    <select id="server-select"></select>
+                </label>
+            </div>
+            <div class="ss-toolbar-actions">
+                <button id="capture-button" class="primary">Capture Now</button>
+                <span id="capture-status" class="capture-status"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="ss-main">
+        <nav class="ss-tabs">
+            <button class="tab-button active" data-tab="dashboard">Dashboard</button>
+            <button class="tab-button" data-tab="details">Details</button>
+        </nav>
+
+        <section id="tab-dashboard" class="tab-panel active"></section>
+        <section id="tab-details" class="tab-panel"></section>
+    </main>
+</div>
+
+<script src="js/core/state.js"></script>
+<script src="js/core/api.js"></script>
+<script src="js/core/tabs.js"></script>
+<script src="js/sections/dashboard.js"></script>
+<script src="js/sections/details.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

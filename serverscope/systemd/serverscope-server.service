@@ -1,0 +1,20 @@
+[Unit]
+Description=ServerScope Server (Web/API)
+After=network.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=serverscope
+Group=serverscope
+WorkingDirectory=/serverscope_mnt
+EnvironmentFile=-/serverscope_mnt/config/app.env
+ExecStart=/serverscope_mnt/bin/serverscope-server.sh
+Restart=on-failure
+RestartSec=10
+
+# Give it a bit of time to stop gracefully
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

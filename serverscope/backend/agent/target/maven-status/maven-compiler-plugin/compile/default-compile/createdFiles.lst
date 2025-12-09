@@ -1,0 +1,6 @@
+com/serverscope/agent/capture/CommandResult.class
+com/serverscope/agent/ServerScopeAgentApplication.class
+com/serverscope/agent/cli/AgentCliRunner.class
+com/serverscope/agent/capture/FullCaptureService$PackageParts.class
+com/serverscope/agent/capture/CommandRunner.class
+com/serverscope/agent/capture/FullCaptureService.class
